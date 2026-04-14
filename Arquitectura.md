@@ -7,4 +7,4 @@
 - CI/CD: GitHub Actions
 
 ## Diagrama
-![Arquitectura](https://github.com/Veloz2/Entre_Trazo/blob/developer/docs/Diagrama_EntreTrazo.png)
+![Arquitectura](frontend/imagenes/Diagrama_EntreTrazo.png)
