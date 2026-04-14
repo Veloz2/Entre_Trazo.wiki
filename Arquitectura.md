@@ -7,4 +7,4 @@
 - CI/CD: GitHub Actions
 
 ## Diagrama
-![Arquitectura](frontend/imagenes/Diagrama_EntreTrazo.png)
+![Diagrama](frontend/imagenes/Diagrama_EntreTrazo.png)
